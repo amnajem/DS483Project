@@ -1,5 +1,58 @@
-1. Dataset and class distribution The SMS Spam Collection contains [N_original] messages labelled ham or spam. We found [N_dup] exact duplicates and removed them before splitting to avoid leakage between training and test sets, leaving 5,169 unique messages. The data is imbalanced: 4,516 ham (87.37%) and 653 spam (12.63%). A classifier that always predicts ham would reach about 87% accuracy while detecting no spam, so later tasks use precision, recall and F1 for the spam class and a stratified split.How to run
-Open DS483Project.ipynb in Google Colab or Jupyter Notebook.
-Upload the dataset file (SMSSpamCollection or spam.csv) into a data/ folder.
-Install dependencies if needed: pip install nltk seaborn scikit-learn pandas matplotlib
-Run all cells from top to bottom.
+# DS483 Project: SMS Spam Detection
+
+---
+
+## Objective
+
+Build and compare NLP models to classify SMS messages as ham or spam.
+
+---
+
+## Dataset
+
+[SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection)
+
+---
+
+## Tools
+
+- Python
+- Jupyter Notebook
+- Google Colab
+
+---
+
+## Models
+
+- Naive bayes
+- Logistic regression
+- LSTM
+- DistilBERT
+
+---
+
+## Findings
+
+| Model               | Accuracy | Precision | Recall | F1-score |
+| ------------------- | -------- | --------- | ------ | -------- |
+| Naive bayes         | 96.3%    | 98.9%     | 71.8%  | 83.2%    |
+| Logistic regression | 96.7%    | 97.1%     | 76.3%  | 85.5%    |
+| LSTM                | 97.3%    | 88.7%     | 90.1%  | 89.4%    |
+| DistilBERT          | 99.2%    | 98.4%     | 95.4%  | 96.9%    |
+
+DistilBERT achieved the best results in our project.
+
+---
+
+## Team Members
+
+- Ahmed Najim
+- Hussain Baroom
+- Mohammed Mansoury
+- Omar Alqarni
+
+---
+
+## Instructor
+
+Dr. Ali Alammary
